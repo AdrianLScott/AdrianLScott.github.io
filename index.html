@@ -300,6 +300,34 @@ footer { color: var(--muted); font-size: 0.9rem; display: grid; gap: 10px; }
     <p class="next">The parser, its guardrails and a 30-case eval set (Spanish and English, including Whisper hallucinations it must reject) are public in <a href="https://github.com/AdrianLScott/controla-ai-parser" target="_blank" rel="noopener">controla-ai-parser</a>, with 34 offline tests. Next: run the evals in CI on every prompt change.</p>
   </section>
 
+  <section class="project" aria-labelledby="delisto">
+    <div class="showcase">
+    <div class="stack">
+      <span class="eyebrow">Co-founded product · Launched in Mazatlán · Built end to end</span>
+      <h2 id="delisto">Delisto: food delivery for my city</h2>
+      <p>A food-delivery app I co-founded and built end to end: customers browse nearby restaurants, filter by category and price, read reviews, explore menus and build a cart. React Native app, Node.js and MySQL backend, all designed, built and operated by me.</p>
+      <div class="metrics">
+        <div class="metric">30<small>restaurants</small></div>
+        <div class="metric">2,000<small>registered users</small></div>
+        <div class="metric">20&ndash;30<small>purchases a month</small></div>
+      </div>
+      <div class="tags"><span class="tag">React Native</span><span class="tag">Node.js</span><span class="tag">MySQL</span></div>
+    </div>
+    <figure class="phone">
+      <div class="screen"><video src="media/delisto-demo.mp4" poster="media/delisto-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Delisto demo: sign in, browse restaurants, menus, reviews, cart and profile"></video></div>
+      <figcaption>Demo recorded on Android<br>(demo account)</figcaption>
+    </figure>
+    </div>
+
+    <div class="decisions">
+      <div class="decision"><h3>Server-driven UI</h3><p>The client leans on the backend to build screens dynamically, so layouts and content can change without shipping a new app release.</p></div>
+      <div class="decision"><h3>Product builder logic</h3><p>A flexible product builder lets each restaurant model its own menu items and options without special cases in the app.</p></div>
+      <div class="decision"><h3>Architecture I operated</h3><p>I owned the app, the API and the database, so I lived with every design decision in production.</p></div>
+      <div class="decision"><h3>UX first</h3><p>Fast browsing, filters, reviews and a clear cart, tuned for people ordering dinner from their phone.</p></div>
+    </div>
+    <p class="next">Revived in 2026 with no database backup and outdated dependencies, in a single ~20-minute Claude Code session. The demo above is that revived build.</p>
+  </section>
+
   <section class="project showcase" aria-labelledby="chat">
     <div class="stack">
       <span class="eyebrow">Code sample · 2024 · Hand-written, before AI-first</span>
